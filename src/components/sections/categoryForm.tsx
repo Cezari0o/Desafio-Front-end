@@ -48,7 +48,6 @@ export const CategoryForm = ({ categoryList }: CategoryBoxProps) => {
 
   const submit = (values: FormValues) =>
     filterService.changeFilters((prev) => {
-      // console.log(prev, values);
       return {
         categoryList: values.categoryList,
       };

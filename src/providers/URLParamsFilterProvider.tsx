@@ -52,7 +52,6 @@ export const URLParamsFilterProvider = ({
       setFilters: (state: Partial<FetchParams>) => {
         const newFilters = { ...service.getCurrentFilters(), ...state };
         const queryString = createQueryString(newFilters);
-        // console.log("setFilters", newFilters, queryString);
         router.replace(`?${queryString}`);
       },
     };

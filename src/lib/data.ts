@@ -57,7 +57,6 @@ export class DummyJsonProductService implements IProductService {
         );
     });
 
-    console.log("queryList", queryList, filterParams);
 
     if (queryList.length > 0) {
       const resList = await Promise.all(queryList.map((fn) => fn()));

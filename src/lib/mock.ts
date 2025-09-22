@@ -51,7 +51,6 @@ export class MockFilterService implements IFilterService {
   }
 
   setFilters(state: Partial<FetchParams>) {
-    // console.log("setFilters", state);
     return new Promise<void>((res) => setTimeout(() => res(), 500));
   }
 }
