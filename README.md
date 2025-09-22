@@ -1,6 +1,6 @@
 # Teste Nextjs Bcodex
 
-Repositório com o desafio de desenvolvimento front-end para o processo seletivo da Bcodex. O projeto foi construído utilizando tecnologias como **Next.js**, **TypeScript** e **Tailwind CSS**.
+Repositório com o desafio de desenvolvimento front-end para o processo seletivo da Bcodex. O projeto foi construído utilizando tecnologias **Next.js**, **TypeScript**, **Tailwind CSS** e **Shadcn**.
 
 # Como rodar o projeto
 
