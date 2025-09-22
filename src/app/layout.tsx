@@ -4,6 +4,7 @@ import "./globals.css";
 import { inter } from "@/lib/fonts";
 import { Header } from "@/components/layout/header";
 import clsx from "clsx";
+import { URLParamsFilterProvider } from "@/providers";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -35,7 +36,9 @@ export default function RootLayout({
         )}
       >
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1">
+          <URLParamsFilterProvider>{children}</URLParamsFilterProvider>
+        </main>
       </body>
     </html>
   );

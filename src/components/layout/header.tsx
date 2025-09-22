@@ -43,7 +43,7 @@ export const Header = () => {
   const avatarImg = "https://avatar.iran.liara.run/public";
 
   return (
-    <header className="w-full p-5 px-8 flex align-center">
+    <header className="w-full p-5 px-8 flex align-center border-b-1 border-gray-300">
       <Link href={"/"} className="flex justify-center items-center">
         <Image
           height={50}
